@@ -1,0 +1,18 @@
+setup | nDCG@10 | Recall@20
+naive_bm25 | 0.523 | 0.748
+naive_dense | 0.616 | 0.855
+naive_hybrid | 0.671 | 0.899
+noheaders_bm25 | 0.537 | 0.724
+noheaders_dense | 0.603 | 0.785
+noheaders_hybrid | 0.659 | 0.828
+nometa_bm25 | 0.517 | 0.723
+nometa_dense | 0.555 | 0.762
+nometa_hybrid | 0.642 | 0.806
+struct_bm25 | 0.519 | 0.743
+struct_dense | 0.599 | 0.799
+struct_hybrid | 0.644 | 0.825
+
+permutation test, naive vs struct nDCG@10, 10000 samples
+bm25: p = 0.883
+dense: p = 0.578
+hybrid: p = 0.386
